@@ -114,6 +114,7 @@ analgesics-pharmacovigilance-faers/
 ├── docs/
 ├── requirements.txt
 └── README.md
+```
 
 ## Key findings
 
