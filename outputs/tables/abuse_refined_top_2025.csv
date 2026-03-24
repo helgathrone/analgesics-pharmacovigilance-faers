@@ -1,0 +1,24 @@
+canonical_drug,pt_clean,count
+duloxetine,Withdrawal syndrome,110
+duloxetine,Drug withdrawal syndrome,80
+duloxetine,Drug dependence,58
+duloxetine,Drug abuse,39
+duloxetine,Substance abuse,19
+gabapentin,Drug dependence,281
+gabapentin,Drug abuse,264
+gabapentin,Withdrawal syndrome,155
+gabapentin,Euphoric mood,143
+gabapentin,Drug withdrawal syndrome,57
+gabapentin,Substance abuse,21
+pregabalin,Drug abuse,843
+pregabalin,Drug dependence,790
+pregabalin,Withdrawal syndrome,535
+pregabalin,Substance abuse,207
+pregabalin,Drug withdrawal syndrome,148
+pregabalin,Euphoric mood,44
+tramadol,Drug dependence,613
+tramadol,Drug abuse,425
+tramadol,Drug withdrawal syndrome,185
+tramadol,Withdrawal syndrome,132
+tramadol,Substance abuse,32
+tramadol,Euphoric mood,11

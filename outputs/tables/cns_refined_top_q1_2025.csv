@@ -1,0 +1,39 @@
+canonical_drug,pt_clean,count
+duloxetine,Dizziness,127
+duloxetine,Fall,67
+duloxetine,Cognitive disorder,56
+duloxetine,Balance disorder,33
+duloxetine,Disturbance in attention,28
+duloxetine,Gait disturbance,24
+duloxetine,Confusional state,23
+duloxetine,Dysarthria,4
+duloxetine,Amnesia,3
+gabapentin,Confusional state,263
+gabapentin,Dizziness,139
+gabapentin,Fall,80
+gabapentin,Balance disorder,44
+gabapentin,Gait disturbance,39
+gabapentin,Dysarthria,33
+gabapentin,Cognitive disorder,26
+gabapentin,Disturbance in attention,24
+gabapentin,Ataxia,14
+gabapentin,Amnesia,13
+pregabalin,Dizziness,442
+pregabalin,Gait disturbance,250
+pregabalin,Confusional state,200
+pregabalin,Fall,177
+pregabalin,Amnesia,116
+pregabalin,Disturbance in attention,92
+pregabalin,Balance disorder,40
+pregabalin,Cognitive disorder,36
+pregabalin,Dysarthria,18
+pregabalin,Ataxia,4
+tramadol,Confusional state,329
+tramadol,Dizziness,287
+tramadol,Fall,158
+tramadol,Gait disturbance,75
+tramadol,Amnesia,72
+tramadol,Cognitive disorder,34
+tramadol,Disturbance in attention,29
+tramadol,Balance disorder,14
+tramadol,Dysarthria,6
